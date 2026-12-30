@@ -15,6 +15,9 @@ const CELL_COMMON_CLASSES =
 
 const MEMORY_SQUARED_MEMBER_ID = 831990;
 
+// Tells search engines these links are paid, so they pass no ranking credit
+const PAID_LINK_REL = "sponsored nofollow";
+
 function SponsorCell({
   children,
   className,
@@ -269,6 +272,7 @@ export function SponsorsSection() {
               <div className="cell lg:w-[160px] lg:h-[160px] aspect-square w-full border border-[#1e1d1d] flex items-center p-5 border-l-1 border-t-1">
                 <a
                   href="https://memory2.co/"
+                  rel={PAID_LINK_REL}
                   className="brightness-100 grayscale hover:grayscale-0 w-full h-full flex items-center justify-center"
                 >
                   <img
@@ -287,6 +291,7 @@ export function SponsorsSection() {
                 >
                   <a
                     href={sponsor.website || "#"}
+                    rel={PAID_LINK_REL}
                     className="brightness-100 grayscale hover:grayscale-0 w-full h-full flex items-center justify-center"
                   >
                     <img
@@ -325,6 +330,7 @@ export function SponsorsSection() {
                 >
                   <a
                     href={sponsor.website || "#"}
+                    rel={PAID_LINK_REL}
                     className="brightness-100 grayscale opacity-30 hover:opacity-100 hover:grayscale-0 w-full h-full flex items-center justify-center"
                   >
                     <img
